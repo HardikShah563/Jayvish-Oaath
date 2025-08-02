@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.alike-angular-regular {
+  font-family: "Alike Angular", serif;
+  font-weight: 400;
+  font-style: normal;
+}
